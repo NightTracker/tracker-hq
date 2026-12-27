@@ -1,12 +1,19 @@
 [
   {
         "title": "Who's hunting tonight? ",
-        "date": "Dec 26, 2026",
+        "date": "Dec 20, 2026",
         "message": "Night Tracker Hunt Co Promo.",
         "video_url": "https://night-tracker.s3.us-east-2.amazonaws.com/Night+Tracker+Promo+New+1080.mp4",
         "image_url": "https://night-tracker.s3.us-east-2.amazonaws.com/playpromo.jpg",
         "link": ""
     },
+    {
+    "title": "New guide: thermal coyote hunting in winter",
+    "date": "December 26, 2026",
+    "message": "Breeding season is about to start. Here's how to pick the right night, set up for the wind, scan and call.",
+    "image_url": "https://night-tracker.com/assets/promo.jpg",
+    "link": "https://night-tracker.com/thermal-coyote-hunting"
+  },
   {
     "title": "New Facebook Page",
     "date": "November 23, 2026",
