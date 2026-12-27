@@ -7,7 +7,7 @@
   },
   {
     "title": "Thermal Scopes",
-    "desc": "AGM, Pulsar, and Bering Optics.",
+    "desc": "Scopes, scanners, and range finders.",
     "icon": "camera",
     "url": ""
   },
@@ -19,7 +19,7 @@
   },
   {
     "title": "Electronic Callers",
-    "desc": "FoxPro & Icotec setups.",
+    "desc": "Callers, remotes, and decoys.",
     "icon": "speaker",
     "url": ""
   },
@@ -34,5 +34,11 @@
     "desc": "Hearing protection and reduced recoil.",
     "icon": "volume_off",
     "url": ""
+  },
+    {
+    "title": "Make gear for night hunters?",
+    "desc": "Tap to see how to work with us.",
+    "icon": "handshake",
+    "url": "https://night-tracker.com/partners"
   }
 ]
